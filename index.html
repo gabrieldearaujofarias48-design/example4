@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navalha Neon | Cyber Barber & Grooming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Navalha <span>Neon</span></a>
+            <div class="nav-search">
+                <input type="text" id="searchInput" placeholder="Buscar produto ou cuidado...">
+            </div>
+            <div class="nav-actions">
+                <span class="cart-icon">🛒 <span id="cartCount">0</span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-banner">
+        <div class="hero-content">
+            <p class="hero-tag">ESTILO • ATITUDE • PERFORMANCE</p>
+            <h1 class="hero-title">O Futuro do <br>Visual Masculino</h1>
+            <p class="hero-subtitle">Produtos e cuidados premium com entrega rápida e pedido direto via WhatsApp.</p>
+            <div class="hero-buttons">
+                <a href="#vitrine" class="btn-primary">Ver Produtos</a>
+                <a href="#localizacao" class="btn-secondary">Nossa Barbearia</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="filter-section">
+            <h2 class="section-title">Nossa Vitrine</h2>
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="cabelo">Cabelo</button>
+                <button class="filter-btn" data-filter="barba">Barba</button>
+                <button class="filter-btn" data-filter="rosto">Rosto & Corpo</button>
+                <button class="filter-btn" data-filter="kits">Kits Presente</button>
+            </div>
+        </section>
+        
+        <section class="products-grid" id="vitrine">
+            </section>
+
+        <section class="location-section" id="localizacao">
+            <h2 class="section-title">O QG da Navalha</h2>
+            <div class="location-grid">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197576508566!2d-46.6564943!3d-23.5613497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c977a4!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="location-info">
+                    <h3>Experiência Exclusiva</h3>
+                    <p class="address">📍 Avenida Paulista, 1000 — Jardins, São Paulo/SP</p>
+                    <hr class="divider">
+                    <div class="info-block">
+                        <h4>Horários</h4>
+                        <p>Terça a Sexta: 10h às 21h</p>
+                        <p>Sábado: 09h às 20h</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>Contato Direto</h4>
+                        <p>📞 (11) 99999-9999</p>
+                        <p>✉️ contato@navalhaneon.com.br</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Navalha Neon Concept. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
